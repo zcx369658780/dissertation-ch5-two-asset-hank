@@ -1,0 +1,1 @@
+公开通勤资料按人数统计。北京采用环京进京口径，上海采用周边城市跨城流入口径。[北京 2022 年通勤特征](https://peking.bjd.com.cn/content/s64645a60e4b085a329efd608.html) · [上海周边 2022 年跨城通勤](https://www.shplanning.com.cn/information/detail/id/288.html)
